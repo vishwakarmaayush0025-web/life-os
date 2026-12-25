@@ -1,1 +1,10 @@
-
+{
+  "name": "LIFE OS",
+  "short_name": "LIFE OS",
+  "description": "Your Life. Your World.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#071426",
+  "theme_color": "#071426",
+  "icons": []
+}
