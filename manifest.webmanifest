@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "LIFE OS — Your Life. Your World.",
+  "short_name": "LIFE OS",
+  "description": "A private, offline-first life tracker.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#071426",
+  "theme_color": "#071426",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
